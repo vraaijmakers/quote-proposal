@@ -21,7 +21,7 @@
     "stripe": "^22.1.0"
   },
   "devDependencies": {
-    "@netlify/plugin-nextjs": "^5.15.10",
+    "@netlify/plugin-nextjs": "^5.15.11",
     "@tailwindcss/postcss": "^4",
     "@types/canvas-confetti": "^1.9.0",
     "@types/node": "^20",
